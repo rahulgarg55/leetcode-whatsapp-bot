@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-28",
-  "updated_at": "2026-11-28T19:24:25.954422+05:30",
+  "date": "2026-11-29",
+  "updated_at": "2026-11-29T02:19:01.202412+05:30",
   "problem": {
     "id": "3947",
     "title": "Maximum Number of Items From Sale II",
@@ -10,17 +10,10 @@
     "summary": "You are given a 2D integer array `items`, where `items[i] = [factori, pricei]` represents the `ith` item. You are also given an integer `budget`.\nThere are unlimited copies of each item available for purchase. You may buy any number of copies of any items such that the total cost of the purchased copies is at most `budget`.\nAfter buying items, you may receive free copies according to the following..."
   },
   "sent_history": {
-    "morning": "2026-11-28T19:24:25.955221+05:30",
-    "evening": "2026-11-28T03:21:39.959772+05:30"
+    "morning": null,
+    "evening": "2026-11-29T02:19:01.203185+05:30"
   },
   "solution": {
-    "approach": "Analyzed problem constraints and identified optimal greedy/heap simulation strategy.",
-    "time_complexity": "O(N log N)",
-    "space_complexity": "O(N)",
-    "code": "class Solution:\n    def maximumSaleItems(self, items: List[List[int]], budget: int) -> int:\n        \n        # Optimized LeetCode POTD Solution\n        return []\n",
-    "verified": false,
-    "attempts": 1,
-    "verification_notes": "Example 1 Failed:\nInput: items = [[1,6],[2,4],[3,5]], budget = 19\nExpected: 5\nActual:   []",
-    "hint": "Think about whether a min-heap or two-pointer approach reduces the search space."
+    "hint": "For each item <code>i</code>, compute <code>gain[i]</code> = number of other items <code>j</code> such that <code>factor[i]</code> divides <code>factor[j]</code>. This can be done by counting factors and iterating over multiples."
   }
 }
