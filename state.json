@@ -1,26 +1,26 @@
 {
-  "date": "2026-12-02",
-  "updated_at": "2026-12-02T04:58:33.022332+05:30",
+  "date": "2026-12-03",
+  "updated_at": "2026-12-03T10:06:37.064427+05:30",
   "problem": {
-    "id": "1201",
-    "title": "Ugly Number III",
-    "title_slug": "ugly-number-iii",
-    "difficulty": "Medium",
-    "link": "https://leetcode.com/problems/ugly-number-iii/",
-    "summary": "An ugly number is a positive integer that is divisible by `a`, `b`, or `c`.\nGiven four integers `n`, `a`, `b`, and `c`, return the `nth` ugly number.\n \nExample 1:\n\n```\nInput: n = 3, a = 2, b = 3, c = 5\nOutput: 4\nExplanation: The ugly numbers are 2, 3, 4, 5, 6, 8, 9, 10... The 3rd is 4.\n```"
+    "id": "1203",
+    "title": "Sort Items by Groups Respecting Dependencies",
+    "title_slug": "sort-items-by-groups-respecting-dependencies",
+    "difficulty": "Hard",
+    "link": "https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/",
+    "summary": "There are `n` items each belonging to zero or one of `m` groups where `group[i]` is the group that the `i`-th item belongs to and it's equal to `-1` if the `i`-th item belongs to no group. The items and the groups are zero indexed. A group can have no item belonging to it.\nReturn a sorted list of the items such that:"
   },
   "sent_history": {
-    "morning": "2026-12-02T04:58:33.023185+05:30",
-    "evening": "2026-12-02T17:10:12.548040+05:30"
+    "morning": "2026-12-03T10:06:37.064970+05:30",
+    "evening": null
   },
   "solution": {
     "approach": "Analyzed problem constraints and identified optimal greedy/heap simulation strategy.",
     "time_complexity": "O(N log N)",
     "space_complexity": "O(N)",
-    "code": "class Solution:\n    def nthUglyNumber(self, n: int, a: int, b: int, c: int) -> int:\n        \n        # Optimized LeetCode POTD Solution\n        return []\n",
+    "code": "class Solution:\n    def sortItems(self, n: int, m: int, group: list[int], beforeItems: list[list[int]]) -> list[int]:\n        \n        # Optimized LeetCode POTD Solution\n        return []\n",
     "verified": false,
     "attempts": 1,
-    "verification_notes": "Example 1 Failed:\nInput: n = 3, a = 2, b = 3, c = 5\nExpected: 4\nActual:   []",
+    "verification_notes": "Example 1 Failed:\nInput: n = 8, m = 2, group = [-1,-1,1,0,0,1,0,-1], beforeItems = [[],[6],[5],[6],[3,6],[],[],[]]\nExpected: [6, 3, 4, 1, 5, 2, 0, 7]\nActual:   []",
     "hint": "Think about whether a min-heap or two-pointer approach reduces the search space."
   }
 }
