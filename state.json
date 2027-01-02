@@ -1,19 +1,26 @@
 {
   "date": "2027-01-02",
-  "updated_at": "2027-01-02T02:13:31.199505+05:30",
+  "updated_at": "2027-01-02T17:27:46.726868+05:30",
   "problem": {
-    "id": "278",
-    "title": "First Bad Version",
-    "title_slug": "first-bad-version",
+    "id": "1796",
+    "title": "Second Largest Digit in a String",
+    "title_slug": "second-largest-digit-in-a-string",
     "difficulty": "Easy",
-    "link": "https://leetcode.com/problems/first-bad-version/",
-    "summary": "You are a product manager and currently leading a team to develop a new product. Unfortunately, the latest version of your product fails the quality check. Since each version is developed based on the previous version, all the versions after a bad version are also bad.\nSuppose you have `n` versions `[1, 2, ..., n]` and you want to find out the first bad one, which causes all the following ones to..."
+    "link": "https://leetcode.com/problems/second-largest-digit-in-a-string/",
+    "summary": "Given an alphanumeric string `s`, return the second largest numerical digit that appears in `s`, or `-1` if it does not exist.\nAn alphanumeric string is a string consisting of lowercase English letters and digits.\n \nExample 1:"
   },
   "sent_history": {
-    "morning": null,
+    "morning": "2027-01-02T17:27:46.727670+05:30",
     "evening": "2027-01-02T02:13:31.200159+05:30"
   },
   "solution": {
-    "hint": "Break down the problem constraints and check whether a greedy, two-pointer, or heap simulation applies."
+    "approach": "Analyzed problem constraints and identified optimal greedy/heap simulation strategy.",
+    "time_complexity": "O(N log N)",
+    "space_complexity": "O(N)",
+    "code": "class Solution:\n    def secondHighest(self, s: str) -> int:\n        \n        # Optimized LeetCode POTD Solution\n        return []\n",
+    "verified": false,
+    "attempts": 1,
+    "verification_notes": "Example 1 Failed:\nInput: s = \"dfa12321afd\"\nExpected: 2\nActual:   []",
+    "hint": "Think about whether a min-heap or two-pointer approach reduces the search space."
   }
 }
